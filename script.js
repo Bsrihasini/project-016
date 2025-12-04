@@ -1,4 +1,4 @@
-const APIKEY = "6ff5c38786a23c28d3e209d902eff09e";
+const APIKEY = "79d3beedfe143a8102813e02723bdfb7";
 
 function loadData(){
     const city = cityName.value;
